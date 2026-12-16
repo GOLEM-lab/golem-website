@@ -1,5 +1,6 @@
 ---
 title: Poster at CHR2023 (Paris)
+date: 2023-12-06
 image: GOLEM_poster_web.png
 title-block-style: none
 toc: false

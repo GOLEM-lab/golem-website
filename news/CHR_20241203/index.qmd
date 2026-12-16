@@ -1,5 +1,6 @@
 ---
 title: Three posters at CHR2024 (Aarhus)
+date: 2024-12-03
 image: golem-kg_chr2024.png
 title-block-style: none
 toc: false

@@ -1,10 +1,11 @@
 ---
 title: Event in Stuttgart
+date: 2023-01-27
 image: JVMG.jpg
 title-block-style: none
 toc: false
 priority: 1
-description: 27 Jan. Second presentation of the project at Stuttgart Media University
+description: 27 January 2023. Second presentation of the project at Stuttgart Media University
 categories:
   - events
   - news

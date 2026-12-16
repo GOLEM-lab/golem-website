@@ -1,5 +1,6 @@
 ---
 title: What is a Golem?
+date: 2023-04-21
 author: Federico Pianzola
 image: /static/logotype_oblique.png
 title-block-style: none

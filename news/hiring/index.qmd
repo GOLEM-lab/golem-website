@@ -1,7 +1,7 @@
 ---
 author: Federico Pianzola
 title: We're hiring!
-date: today
+date: 2022-11-23
 image: RUG_logo_small.jpg
 title-block-style: none
 toc: true

@@ -1,5 +1,6 @@
 ---
 title: Ontologies for Narrative and Fiction (online workshop)
+date: 2023-07-03
 image: ../collaborations/RUG_logo_small.jpg
 title-block-style: none
 toc: false

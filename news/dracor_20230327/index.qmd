@@ -1,5 +1,6 @@
 ---
 title: CLS-INFRA fellowship
+date: 2023-03-27
 image: CLSlogo.jpg
 title-block-style: none
 toc: false

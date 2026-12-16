@@ -1,5 +1,6 @@
 ---
 title: Evolutionary Aesthetics Seminar
+date: 2023-02-13
 image: /static/logotype_oblique.png
 title-block-style: none
 toc: false

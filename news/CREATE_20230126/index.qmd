@@ -1,10 +1,11 @@
 ---
 title: First event (Amsterdam + online)
+date: 2023-01-26
 image: CREATE.jpeg
 title-block-style: none
 toc: false
 priority: 1
-description: 26 Jan. First presentation of the project at the CREATE Salon at the University of Amsterdam (+ online)
+description: 26 January 2023. First presentation of the project at the CREATE Salon at the University of Amsterdam (+ online)
 categories:
   - events
   - news
