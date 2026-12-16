@@ -1,5 +1,7 @@
 project:
   type: website
+  resources:
+    - ai-research-assistant/index.html
   
 website:
   site-url: "https://golemlab.eu"
