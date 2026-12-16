@@ -4,7 +4,7 @@ page-layout: custom
 toc: false
 css: index.css
 socials:
-  twitter: fpianz
+  bluesky: fpianz.eurosky.social
 shortcodes:
   - socials.lua
 listing: 
@@ -82,7 +82,7 @@ listing:
 
 :::{.socials}
 {{< mastodon https://mstdn.social/@fpianz >}}
-{{< twitter fpianz >}}
+{{< bluesky fpianz.eurosky.social >}}
 {{< github GOLEM-lab >}}
 {{< orcid 0000-0001-6634-121X >}}
 :::

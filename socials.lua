@@ -1,5 +1,5 @@
-function twitter(handle)
-  local output = '<a href="https://twitter.com/' .. pandoc.utils.stringify(handle) .. '"><i class="bi bi-twitter" ></i></a>'
+function bluesky(handle)
+  local output = '<a href="https://bsky.app/profile/' .. pandoc.utils.stringify(handle) .. '"><i class="bi bi-bluesky" ></i></a>'
   return pandoc.RawBlock('html', output)
 end
 
