@@ -9,12 +9,21 @@ body {
     font-size: 0.875em;
 }
 
-h1{
-  font-family: 'Rubik';
+/* titles and menu in the font of the logo */
+h1,h2,h3,h4,.habout{
+  font-family: 'Bandal', 'Rubik', sans-serif;
+  word-spacing: -.18em;
 }
 
-h2,h3,h4{
-  font-family: 'Rubik';
+/* the title of the side menu ("On this page") stays in Rubik */
+#toc-title{
+  font-family: 'Rubik', sans-serif;
+  word-spacing: normal;
+}
+
+.navbar .navbar-nav .nav-link {
+  font-family: 'Bandal', 'Rubik', sans-serif;
+  font-size: 1.3rem;
 }
 
 .h0{
@@ -60,8 +69,7 @@ a.btn-links:hover{
 }
 
 .habout{
-  font-size: 1.75em;
-  font-family: 'Rubik';
+  font-size: 2.1em;
   font-weight: 200;
 }
 
@@ -72,12 +80,12 @@ h1{
 
 h2{
   font-weight: 200;
-  font-size: 2em;
+  font-size: 2.4em;
 }
 
 h3{
   font-weight: 200;
-  font-size: 1.5em;
+  font-size: 1.8em;
 }
 
 h4.f4{
@@ -102,8 +110,6 @@ h1.f3{
 @media screen and (min-width: 999px) {
   .navbar .navbar-nav .nav-link {
     color:  #99978d;
-    font-size: 1rem;
-    text-transform: uppercase;
   }
   .navbar .navbar-nav .nav-link:hover {
     color: white;
