@@ -19,6 +19,21 @@
     ]
   },
   {
+    "listing": "/news/index.html",
+    "items": [
+      "/news/CHR_20241203/index.html",
+      "/news/CHR_20231206/index.html",
+      "/news/ontology-workshop/index.html",
+      "/news/why_golem/index.html",
+      "/news/dracor_20230327/index.html",
+      "/news/CREATE_20230126/index.html",
+      "/news/JVMG_20230128/index.html",
+      "/news/EVO_AESTH_20230213/index.html",
+      "/news/collaborations/index.html",
+      "/news/OTW_20221220/index.html"
+    ]
+  },
+  {
     "listing": "/index.html",
     "items": [
       "/news/CHR_20241203/index.html",
@@ -42,21 +57,6 @@
       "/publications/linked_potter/index.html",
       "/publications/first_wattpad/index.html",
       "/publications/complexity/index.html"
-    ]
-  },
-  {
-    "listing": "/news/index.html",
-    "items": [
-      "/news/CHR_20241203/index.html",
-      "/news/CHR_20231206/index.html",
-      "/news/ontology-workshop/index.html",
-      "/news/why_golem/index.html",
-      "/news/dracor_20230327/index.html",
-      "/news/CREATE_20230126/index.html",
-      "/news/JVMG_20230128/index.html",
-      "/news/EVO_AESTH_20230213/index.html",
-      "/news/collaborations/index.html",
-      "/news/OTW_20221220/index.html"
     ]
   }
 ]
