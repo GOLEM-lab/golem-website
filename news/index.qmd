@@ -4,6 +4,7 @@ listing:
   id: news
   fields: [image, title, description]
   contents: 
+    - AI-research-assistant_20261216
     - CHR_20241203
     - CHR_20231206
     - ontology-workshop

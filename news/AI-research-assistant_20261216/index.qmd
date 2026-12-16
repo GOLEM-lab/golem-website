@@ -1,0 +1,22 @@
+---
+author: Federico Pianzola
+title: A template for research with AI agents
+date: 2026-12-16
+image: AI-research-assistant.png
+title-block-style: none
+toc: false
+priority: 0
+description: A free template for research projects in which an AI agent works from written instructions.
+categories:
+  - news
+---
+
+[AI-research-assistant](/ai-research-assistant/index.html) is a template for research projects in which an AI agent, such as Claude Code or OpenCode, works from written instructions. The agent can write code, run analyses, keep records and check results, while you take the research decisions.
+
+If you want, the agent asks you questions about your research design and your methods at each stage of the project. It writes down your answers in your own words and is instructed not to suggest any. You can also turn these questions off and use the rest of the template.
+
+The template was designed for NLP, digital humanities and computational social science, but you can use it in many other fields. You are free to use and adapt it: the code is under the MIT licence and the text under CC BY 4.0.
+
+- [What the template does and how to start](/ai-research-assistant/index.html)
+- [The template on GitHub](https://github.com/GOLEM-lab/AI-research-assistant)
+- [The citation on Zenodo](https://doi.org/10.5281/zenodo.25296244)
