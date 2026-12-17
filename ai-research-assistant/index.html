@@ -418,7 +418,7 @@ footer.page p{margin:0 0 .3em}
   <details><summary>Where do my data go?</summary>
     <p>Whatever the agent opens goes to the company that provides its model, unless the model runs on your own computer. Check the rules of your institution first, then list in <code>data/README.md</code> which services may receive each dataset. If you can, keep private data outside the project folder. If they have to be inside, put them in <code>data/private/</code>. The template's settings tell Claude Code and OpenCode not to open that folder, but they do not block every way of reading it. They do not stop Codex, so with Codex always keep private data outside the project folder.</p></details>
   <details><summary>Does the agent always follow the rules?</summary>
-    <p>No. The rules are written instructions, and a model can miss one. The template has been tested on invented projects, and <a href="https://github.com/GOLEM-lab/AI-research-assistant/blob/main/.agents/skills/design-review/evals/results.md">every test run is on GitHub</a>. Up to 16 December 2026, 71 of the 380 runs failed, which means that the agent missed at least one of the points checked in that test. These numbers include every run, with several models and with earlier drafts of the instructions; the list gives the model and the result of each one. Read what the agent wants to do before you allow it, and check the results yourself.</p></details>
+    <p>No. The rules are written instructions, and a model can miss one. The template has been tested on invented projects, and <a href="https://github.com/GOLEM-lab/AI-research-assistant/blob/main/.agents/skills/design-review/evals/results.md">every test run is on GitHub</a>. Up to 17 December 2026, 74 of the 390 runs failed, which means that the agent missed at least one of the points checked in that test. These numbers include every run, with several models and with earlier drafts of the instructions; the list gives the model and the result of each one. Read what the agent wants to do before you allow it, and check the results yourself.</p></details>
   <details><summary>Which agents can I use?</summary>
     <p>The template has settings for Claude Code, Codex and OpenCode. It has been tested in Claude Code and, with free models, in OpenCode, but not yet in Codex. Other agents can work with it if you tell them to read <code>AGENTS.md</code> first.</p></details>
   <details><summary>Can I use a local model?</summary>
@@ -445,12 +445,12 @@ footer.page p{margin:0 0 .3em}
   <h2>Cite the template</h2>
   <div class="grid cite">
     <div class="card"><h3>Reference</h3>
-      <div class="copy"><pre style="font-family:inherit;font-size:1rem">Federico Pianzola. (2026). GOLEM-lab/AI-research-assistant: v.0.1. Zenodo. https://doi.org/10.5281/zenodo.25296244</pre><button type="button">Copy</button></div>
+      <div class="copy"><pre style="font-family:inherit;font-size:1rem">Federico Pianzola. (2026). GOLEM-lab/AI-research-assistant: v.0.2. Zenodo. https://doi.org/10.5281/zenodo.25296244</pre><button type="button">Copy</button></div>
       <p>This DOI covers all versions and opens the latest one. The code is under the <a href="https://github.com/GOLEM-lab/AI-research-assistant/blob/main/LICENSE">MIT licence</a> and the text under <a href="https://github.com/GOLEM-lab/AI-research-assistant/blob/main/LICENSE-text.md">CC BY 4.0</a>. Keep the files <code>LICENSE</code> and <code>LICENSE-text.md</code> in your project for the parts that come from the template. You choose the licences of your own code, text and data.</p></div>
     <div class="card"><h3>BibTeX</h3>
       <div class="copy bib"><pre>@software{pianzola2026airesearchassistant,
   author    = {Pianzola, Federico},
-  title     = {{GOLEM-lab/AI-research-assistant: v.0.1}},
+  title     = {{GOLEM-lab/AI-research-assistant: v.0.2}},
   year      = {2026},
   publisher = {Zenodo},
   doi       = {10.5281/zenodo.25296244}
